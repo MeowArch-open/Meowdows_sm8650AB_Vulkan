@@ -1,5 +1,5 @@
 // Offline compiler test only, never linked into the deliverable.
-#include "bridge.h"
+#include "../bridge.h"
 #include "shaders.h"
 #include <cstdio>
 #include <cassert>
