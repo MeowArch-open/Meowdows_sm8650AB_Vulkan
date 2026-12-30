@@ -1,7 +1,7 @@
 // Replay the captured B9 shader pair with G280's actual command encoder.
 // All addresses below refer to synthetic allocations, never to a live device.
-#include "gpu-next/dwm/a750.h"
-#include "gpu-next/aperture.h"
+#include "src/dwm/a750.h"
+#include "src/aperture.h"
 #include <cassert>
 #include <cstdio>
 #include <cstring>

@@ -1,8 +1,8 @@
 // Replay G280's CPU-side packet builder on the host. The addresses are numeric
 // inputs only. No GPU is mapped and this program never consumes pixel data.
-#include "gpu-next/dwm/batch.h"
-#include "gpu266/attachment.h"
-#include "gpu266/hardware.h"
+#include "src/dwm/batch.h"
+#include "src/display/attachment.h"
+#include "src/display/hardware.h"
 #include <cstdio>
 #include <cstdlib>
 using namespace zorn;

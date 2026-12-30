@@ -32,8 +32,3 @@ overlay.json
 local-*.h
 .env
 .env.*
-/gpu-next/dwm/out/
-/hot114/overlay.py
-/hot114/ids.h
-**/BDD.hxx
-**/BDD_ErrorLog.hxx
