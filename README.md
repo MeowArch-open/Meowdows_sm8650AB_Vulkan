@@ -2,9 +2,11 @@
 
 Experimental Vulkan ICD and Win32 presentation on the Meowdows D3D11 driver.
 
-**[Redmi K80 · zorn](https://github.com/MeowArch-open/Meowdows_sm8650AB_Vulkan/tree/zorn)** · [All branches](https://github.com/MeowArch-open/Meowdows_sm8650AB_Vulkan/branches)
+## Redmi K80 · zorn
 
-Use `git switch zorn` after cloning to get the complete device checkout. The branch includes its shared sources.
+G282 targets the ZRN0280 adapter from the [G280 WDDM driver](https://github.com/MeowArch-open/Meowdows_sm8650AB_GPU/tree/zorn). The board selection header prevents silent fallback to another DXGI adapter. See `build/aarch64` for the DLLs, ICD manifest and client. Keep them together. The optional `test.cmd` expects the application in `%ProgramFiles%\ZornVK282`. This is an application-local test, with no global ICD registration.
+
+`bash backend/test.sh` uses Python pefile and Unicorn for the ARM64 mock tests. For the pitch test, set `MEOW_GPU_TREE` to a built GPU zorn checkout and run `bash backend/test_pitch.sh`. Real display output, device loss and the optional advanced features require hardware validation. G282 remains experimental.
 
 ## Shared code
 
